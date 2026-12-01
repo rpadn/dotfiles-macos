@@ -14,6 +14,8 @@ vim.lsp.config("pylsp", {
                     enabled = true,
                     strict = true,
                     report_progress = true,
+                    live_mode = false,
+                    dmypy = true,
                 },
                 jedi = {
                     environment = ".venv/",

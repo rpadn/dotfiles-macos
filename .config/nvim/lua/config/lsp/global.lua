@@ -20,10 +20,10 @@ vim.api.nvim_create_autocmd("LspAttach", {
             vim.diagnostic.setqflist()
         end, opts)
         vim.keymap.set("n", "]n", function()
-            vim.diagnostic.goto_next()
+            vim.diagnostic.jump({count=1, float=true})
         end, opts)
         vim.keymap.set("n", "[n", function()
-            vim.diagnostic.goto_prev()
+            vim.diagnostic.jump({count=-1, float=true})
         end, opts)
 
         -- format on save
@@ -47,4 +47,4 @@ vim.diagnostic.config({
     }
 })
 
--- vim.lsp.set_log_level 'debug'
+-- vim.lsp.log.set_level 'debug'

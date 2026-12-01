@@ -21,8 +21,13 @@ vim.opt.undofile = true
 
 vim.opt.hlsearch = true
 vim.opt.incsearch = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
 
 vim.opt.termguicolors = true
+
+vim.opt.title = true
+vim.opt.titlestring = "nvim - %{getcwd()}"
 
 vim.opt.scrolloff = 8
 vim.opt.signcolumn = "yes"
@@ -30,6 +35,13 @@ vim.opt.isfname:append("@-@")
 
 vim.opt.updatetime = 50
 vim.opt.colorcolumn = "80"
+
+-- Disable marks in shared files. Default was
+-- vim.opt.shada = "!,'100,<50,s10,h,r/tmp/,r/private/"
+vim.opt.shada = "!,'0,<50,s10,h,r/tmp/,r/private/"
+
+-- disable right-click for mouse (modal menu)
+vim.opt.mousemodel = "extend"
 
 -- Allow local .nvim.lua
 vim.opt.exrc = true

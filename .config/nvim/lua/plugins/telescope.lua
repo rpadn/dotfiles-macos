@@ -16,13 +16,17 @@ return {
         vim.keymap.set('n', '<leader>fb', builtin.buffers, {})
         vim.keymap.set('n', '<leader>fh', builtin.oldfiles, {})
         vim.keymap.set('n', '<leader>fj', builtin.jumplist, {})
+        vim.keymap.set('n', '<leader>fo', builtin.resume, {})
+        vim.keymap.set('n', '<leader>fs', builtin.marks, {})
         -- misc
         vim.keymap.set('n', '<leader>f/', builtin.command_history, {})
         vim.keymap.set('n', '<leader>fq', builtin.quickfixhistory, {})
         vim.keymap.set('n', '<leader>fk', builtin.keymaps, {})
+        vim.keymap.set('n', '<leader>fe', builtin.registers, {})
+        vim.keymap.set('n', '<leader>sc', builtin.git_commits, {})
         -- search
+        vim.keymap.set('n', '<leader>sh', builtin.search_history, {})
         vim.keymap.set('n', '<leader>ss', builtin.live_grep, {})
-        vim.keymap.set('n', '<leader>sS', builtin.grep_string, {})
         vim.keymap.set('n', '<leader>sw', builtin.grep_string, {})
         vim.keymap.set('n', '<leader>sb', builtin.current_buffer_fuzzy_find, {})
         -- lsp
@@ -42,6 +46,13 @@ return {
                     mappings = {
                         i = {
                             ["<C-d>"] = actions.delete_buffer
+                        }
+                    }
+                },
+                marks = {
+                    mappings = {
+                        i = {
+                            ["<C-d>"] = actions.delete_mark
                         }
                     }
                 }

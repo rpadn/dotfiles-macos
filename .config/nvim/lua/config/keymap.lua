@@ -1,10 +1,5 @@
 vim.g.mapleader = " "
 
--- simpler moving around buffers
-vim.keymap.set("n", "<C-j>", "<C-w><C-j>")
-vim.keymap.set("n", "<C-k>", "<C-w><C-k>")
-vim.keymap.set("n", "<C-l>", "<C-w><C-l>")
-vim.keymap.set("n", "<C-h>", "<C-w><C-h>")
 -- open netrw in splits
 vim.keymap.set("n", "<leader>V", ":Vex<CR>")
 vim.keymap.set("n", "<leader>H", ":Sex<CR>")
@@ -15,16 +10,10 @@ vim.keymap.set("n", "<leader>bn", ":vnew<CR>")
 vim.keymap.set("n", "<leader>c", ":bd<CR>")
 -- force unload current buffer
 vim.keymap.set("n", "<leader>C", ":bd!<CR>")
--- TODO: review need for Buffers plugin
--- close all buffers but current
--- vim.keymap.set("n", "<leader>bo :Bdelete", "other<CR>")
---
--- -- close all hidden buffers
--- vim.keymap.set("n", "<leader>bh :Bdelete", "hidden<CR>")
 -- -- close all buffers
--- vim.keymap.set("n", "<leader>ba :Bdelete", "all<CR>")
--- -- close buffers selectively
--- vim.keymap.set("n", "<leader>bs :Bdelete", "select<CR>")
+vim.keymap.set("n", "<leader>ba", ":%bd<CR>")
+-- close buffers but the current
+vim.keymap.set("n", "<leader>bo", ":%bd|e#<CR>")
 
 -- quick save
 vim.keymap.set("n", "<leader>w", ":w<CR>")
