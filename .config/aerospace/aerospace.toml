@@ -1,3 +1,5 @@
+config-version = 2
+
 # Start AeroSpace at login
 start-at-login = true
 
@@ -83,11 +85,13 @@ inner.vertical =   10
     alt-comma = 'workspace prev'
     alt-period = 'workspace next'
 
+    alt-x = 'move-node-to-monitor next --focus-follows-window --wrap-around'
+
     alt-r = 'mode resize'
     alt-shift-comma = 'mode service'
 
-    alt-f1 = 'focus-monitor left'
-    alt-f2 = 'focus-monitor right'
+    alt-f1 = 'focus-monitor --wrap-around next'
+    # alt-f2 = 'focus-monitor down'
 
     cmd-h = [] # Disable "hide application"
     cmd-alt-ctrl-h = [] # Disable "hide others"
