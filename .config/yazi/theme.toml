@@ -1,0 +1,146 @@
+# PaperColor dark
+# palette source: ~/.vim/plugged/papercolor-theme (dark)
+#   bg      #1c1c1c   cursorline #303030   fg      #d0d0d0
+#   comment #808080   dim        #585858   teal    #5f8787
+#   red     #af005f   green      #5faf00   yellow  #d7af5f
+#   blue    #5fafd7   orange     #d7875f   purple  #af87d7
+#   pink    #ff5faf   aqua       #00afaf   lime    #afd700
+
+[mgr]
+cwd = { fg = "#00afaf" }
+
+syntect_theme = "~/.config/bat/themes/papercolor-dark.tmTheme"
+
+hovered         = { fg = "#1c1c1c", bg = "#5fafd7" }
+preview_hovered = { bg = "#303030" }
+
+find_keyword  = { fg = "#ffaf00", bold = true, italic = true }
+find_position = { fg = "#ff5faf", bold = true, italic = true }
+
+marker_copied   = { fg = "#5faf00", bg = "#5faf00" }
+marker_cut      = { fg = "#af005f", bg = "#af005f" }
+marker_marked   = { fg = "#00afaf", bg = "#00afaf" }
+marker_selected = { fg = "#ffaf00", bg = "#ffaf00" }
+
+count_copied   = { fg = "#1c1c1c", bg = "#5faf00" }
+count_cut      = { fg = "#1c1c1c", bg = "#af005f" }
+count_selected = { fg = "#1c1c1c", bg = "#ffaf00" }
+
+border_symbol = "│"
+border_style  = { fg = "#585858" }
+
+[tabs]
+active   = { fg = "#1c1c1c", bg = "#5f8787", bold = true }
+inactive = { fg = "#d0d0d0", bg = "#303030" }
+
+[mode]
+normal_main = { fg = "#1c1c1c", bg = "#5fafd7", bold = true }
+normal_alt  = { fg = "#5fafd7", bg = "#303030" }
+
+select_main = { fg = "#1c1c1c", bg = "#5faf00", bold = true }
+select_alt  = { fg = "#5faf00", bg = "#303030" }
+
+unset_main = { fg = "#1c1c1c", bg = "#d7875f", bold = true }
+unset_alt  = { fg = "#d7875f", bg = "#303030" }
+
+[status]
+overall   = { fg = "#d0d0d0", bg = "#1c1c1c" }
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+perm_type  = { fg = "#5fafd7" }
+perm_read  = { fg = "#d7af5f" }
+perm_write = { fg = "#af005f" }
+perm_exec  = { fg = "#5faf00" }
+perm_sep   = { fg = "#808080" }
+
+progress_label  = { fg = "#d0d0d0", bold = true }
+progress_normal = { fg = "#5fafd7", bg = "#303030" }
+progress_error  = { fg = "#af005f", bg = "#303030" }
+
+[which]
+cols            = 3
+mask            = { bg = "#303030" }
+cand            = { fg = "#00afaf" }
+rest            = { fg = "#808080" }
+desc            = { fg = "#ff5faf" }
+separator       = "  "
+separator_style = { fg = "#585858" }
+
+[confirm]
+border  = { fg = "#5fafd7" }
+title   = { fg = "#5fafd7" }
+body    = {}
+list    = {}
+btn_yes = { reversed = true }
+btn_no  = {}
+
+[spot]
+border = { fg = "#5fafd7" }
+title  = { fg = "#5fafd7" }
+tbl_col  = { fg = "#5fafd7" }
+tbl_cell = { fg = "#1c1c1c", bg = "#5fafd7" }
+
+[notify]
+title_info  = { fg = "#5faf00" }
+title_warn  = { fg = "#d7af5f" }
+title_error = { fg = "#af005f" }
+
+[pick]
+border   = { fg = "#5fafd7" }
+active   = { fg = "#ff5faf", bold = true }
+inactive = {}
+
+[input]
+border   = { fg = "#5fafd7" }
+title    = {}
+value    = {}
+selected = { reversed = true }
+
+[cmp]
+border   = { fg = "#5fafd7" }
+active   = { reversed = true }
+inactive = {}
+
+[tasks]
+border  = { fg = "#5fafd7" }
+title   = {}
+hovered = { fg = "#ff5faf", underline = true }
+
+[help]
+on      = { fg = "#00afaf" }
+run     = { fg = "#ff5faf" }
+desc    = { fg = "#808080" }
+hovered = { bg = "#585858", bold = true }
+footer  = { fg = "#d0d0d0", bg = "#303030" }
+
+[filetype]
+rules = [
+	# Images
+	{ mime = "image/*", fg = "#d7af5f" },
+
+	# Media
+	{ mime = "{audio,video}/*", fg = "#af87d7" },
+
+	# Archives
+	{ mime = "application/{,g}zip", fg = "#ff5faf" },
+	{ mime = "application/{tar,bzip*,7z*,xz,rar}", fg = "#ff5faf" },
+
+	# Documents
+	{ mime = "application/{pdf,doc,rtf}", fg = "#00afaf" },
+
+	# Empty files
+	{ mime = "inode/empty", fg = "#d7875f" },
+
+	# Special files
+	{ url = "*", is = "orphan", bg = "#af005f", fg = "#d0d0d0" },
+	{ url = "*", is = "exec", fg = "#5faf00" },
+
+	# Dummy files
+	{ url = "*", is = "dummy", bg = "#af005f" },
+	{ url = "*/", is = "dummy", bg = "#af005f" },
+
+	# Fallback
+	{ url = "*/", fg = "#5fafd7" },
+	{ url = "*", fg = "#d0d0d0" },
+]
