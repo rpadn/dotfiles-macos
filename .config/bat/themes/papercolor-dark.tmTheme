@@ -111,6 +111,17 @@
 		</dict>
 		<dict>
 			<key>name</key>
+			<string>Function calls</string>
+			<key>scope</key>
+			<string>variable.function</string>
+			<key>settings</key>
+			<dict>
+				<key>foreground</key>
+				<string>#5fafd7</string>
+			</dict>
+		</dict>
+		<dict>
+			<key>name</key>
 			<string>Functions</string>
 			<key>scope</key>
 			<string>entity.name.function, meta.require, support.function.any-method</string>
